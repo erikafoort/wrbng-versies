@@ -1,4 +1,11 @@
 {
+  "stabiel": {
+    "versie": "2026.02",
+    "build": "202612210613",
+    "datum": "2026-12-21",
+    "samenvatting": "Stabiele uitgave WRBNG-2026.02",
+    "sha256": "cde9cdd881bc5ed6b118624e7dfd9248135d787a61e7a64c19a1e82e4884e185"
+  },
   "test": {
     "build": "202612202053",
     "datum": "2026-12-20"
